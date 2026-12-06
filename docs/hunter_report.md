@@ -1,18 +1,13 @@
-# 🎯 DroperOG Hunter — 2026-12-06 11:28 (تهران)
+# 🎯 DroperOG Hunter — 2026-12-07 00:19 (تهران)
 
-🆕 **2 مورد تازه:**
-
-## 🟡 تسک/کمپین (1)
-
-- **Sign-or-Lose Airdrops: Is Airdrop Registration a Tax on Loyal Farmers?** (همین الان)
-  - https://airdropalert.com/blogs/airdrop-registration-deadlines/
+🆕 **1 مورد تازه:**
 
 ## 🟢 مین‌نت (1)
 
-- **Lista Launchpool Staking (LISTA)** (5d پیش)
+- **Lista Launchpool Staking (LISTA)** (6d پیش)
   - https://lista.org
-  - 🔒 $33,999,935 TVL | 🔗 Binance | 𝕏
+  - 🔒 $35,598,138 TVL | 🔗 Binance | 𝕏
 
 ---
 
-**چشم‌انداز:** 🟡 تسک/کمپین: 1 | 🟢 مین‌نت: 1
+**چشم‌انداز:** 🟢 مین‌نت: 1
