@@ -1,31 +1,29 @@
-# 🎯 DroperOG Hunter — 2026-12-13 08:18 (تهران)
+# 🎯 DroperOG Hunter — 2026-12-14 01:34 (تهران)
 
-🆕 **6 مورد تازه:**
+🆕 **5 مورد تازه:**
 
-## 🟣 تست‌نت (2)
+## 🟣 تست‌نت (1)
 
-- **Zcash NU8 Hits Testnet and ZEC Drops 10%: Why I’m Not Trading It Yet** (36h پیش)
+- **Zcash NU8 Hits Testnet and ZEC Drops 10%: Why I’m Not Trading It Yet** (2d پیش)
   - https://airdropalert.com/blogs/zcash-nu8/
-- **Zcash Quantum Vote: 99.95% Say Yes, and Bonsai Already Runs on Testnet** (2d پیش)
-  - https://airdropalert.com/blogs/zcash-quantum-vote/
 
 ## 🟡 تسک/کمپین (1)
 
-- **Clavicular Satoshi Claim, Airdrop Deadlines and Cloudflare’s Rough Week** (2d پیش)
-  - https://airdropalert.com/blogs/clavicular-satoshi-airdrop-updates/
+- **Who Sells After an Airdrop? How to Read Wallet Flows and Tell Real Buyers From Farmers** (16h پیش)
+  - https://airdropalert.com/blogs/who-sells-after-an-airdrop/
 
 ## 🟢 مین‌نت (3)
 
 - **Allez Labs (-)** (2d پیش)
   - https://defillama.com/protocol/allez-labs
-  - 🔒 $13,284,932 TVL | 🔗 Solana | 𝕏
+  - 🔒 $13,117,977 TVL | 🔗 Solana | 𝕏
 - **FOBO (FOBO)** (3d پیش)
   - https://defillama.com/protocol/fobo
-  - 💰 $1,289,205 | 🔗 Robinhood Chain | 𝕏
+  - 💰 $1,173,247 | 🔗 Robinhood Chain | 𝕏
 - **Arrow Finance (ARROW)** (5d پیش)
   - https://defillama.com/protocol/arrow-finance
-  - 💰 $1,230,455 | 🔗 Robinhood Chain
+  - 💰 $1,164,202 | 🔗 Robinhood Chain
 
 ---
 
-**چشم‌انداز:** 🟣 تست‌نت: 2 | 🟡 تسک/کمپین: 1 | 🟢 مین‌نت: 3
+**چشم‌انداز:** 🟣 تست‌نت: 1 | 🟡 تسک/کمپین: 1 | 🟢 مین‌نت: 3
