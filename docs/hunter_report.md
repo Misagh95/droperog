@@ -1,24 +1,30 @@
-# 🎯 DroperOG Hunter — 2026-12-14 18:12 (تهران)
+# 🎯 DroperOG Hunter — 2026-12-15 17:47 (تهران)
 
-🆕 **4 مورد تازه:**
+🆕 **6 مورد تازه:**
 
-## 🟣 تست‌نت (1)
+## 🟡 تسک/کمپین (1)
 
-- **Zcash NU8 Hits Testnet and ZEC Drops 10%: Why I’m Not Trading It Yet** (2d پیش)
-  - https://airdropalert.com/blogs/zcash-nu8/
+- **Who Sells After an Airdrop? How to Read Wallet Flows and Tell Real Buyers From Farmers** (2d پیش)
+  - https://airdropalert.com/blogs/who-sells-after-an-airdrop/
 
-## 🟢 مین‌نت (3)
+## 🟢 مین‌نت (5)
 
-- **Allez Labs (-)** (3d پیش)
+- **Spin Trading (SPIN)** (11h پیش)
+  - https://defillama.com/protocol/spin-trading
+  - 💰 $55,580 | 🔗 Robinhood Chain | 𝕏
+- **SUBFROSTAMM (-)** (14h پیش)
+  - https://defillama.com/protocol/subfrostamm
+  - 🔒 $9,103,748 TVL | 🔗 Bitcoin | 𝕏
+- **HERMES (HERMES)** (20h پیش)
+  - https://defillama.com/protocol/hermes
+  - 💰 $403,173 | 𝕏
+- **Allez Labs (-)** (4d پیش)
   - https://defillama.com/protocol/allez-labs
-  - 🔒 $13,025,000 TVL | 🔗 Solana | 𝕏
-- **FOBO (FOBO)** (4d پیش)
+  - 🔒 $12,393,440 TVL | 🔗 Solana | 𝕏
+- **FOBO (FOBO)** (5d پیش)
   - https://defillama.com/protocol/fobo
-  - 💰 $1,123,719 | 🔗 Robinhood Chain | 𝕏
-- **Arrow Finance (ARROW)** (6d پیش)
-  - https://defillama.com/protocol/arrow-finance
-  - 💰 $1,167,749 | 🔗 Robinhood Chain
+  - 💰 $1,141,122 | 🔗 Robinhood Chain | 𝕏
 
 ---
 
-**چشم‌انداز:** 🟣 تست‌نت: 1 | 🟢 مین‌نت: 3
+**چشم‌انداز:** 🟡 تسک/کمپین: 1 | 🟢 مین‌نت: 5
