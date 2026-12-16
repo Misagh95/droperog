@@ -1,30 +1,35 @@
-# 🎯 DroperOG Hunter — 2026-12-15 17:47 (تهران)
+# 🎯 DroperOG Hunter — 2026-12-16 12:15 (تهران)
 
-🆕 **6 مورد تازه:**
+🆕 **8 مورد تازه:**
 
-## 🟡 تسک/کمپین (1)
+## 🟡 تسک/کمپین (2)
 
-- **Who Sells After an Airdrop? How to Read Wallet Flows and Tell Real Buyers From Farmers** (2d پیش)
-  - https://airdropalert.com/blogs/who-sells-after-an-airdrop/
+- **MetaMask Staking Shuts Down, Airdrop Deadlines and a Hacker Who Ignored the Bounty** (17h پیش)
+  - https://airdropalert.com/blogs/metamask-staking-airdrop-updates/
+- **Bill Gates Bitcoin Claim: He Says AI Can Break It, So I Checked the Cards** (27h پیش)
+  - https://airdropalert.com/blogs/bill-gates-bitcoin/
 
-## 🟢 مین‌نت (5)
+## 🟢 مین‌نت (6)
 
-- **Spin Trading (SPIN)** (11h پیش)
+- **HyperLink hlHYPE (-)** (15h پیش)
+  - https://www.hyperlink.xyz
+  - 🔒 $8,197,852 TVL | 🔗 Hyperliquid L1 | 𝕏
+- **Spin Trading (SPIN)** (30h پیش)
   - https://defillama.com/protocol/spin-trading
-  - 💰 $55,580 | 🔗 Robinhood Chain | 𝕏
-- **SUBFROSTAMM (-)** (14h پیش)
+  - 💰 $67,215 | 🔗 Robinhood Chain | 𝕏
+- **SUBFROSTAMM (-)** (32h پیش)
   - https://defillama.com/protocol/subfrostamm
-  - 🔒 $9,103,748 TVL | 🔗 Bitcoin | 𝕏
-- **HERMES (HERMES)** (20h پیش)
+  - 🔒 $8,852,247 TVL | 🔗 Bitcoin | 𝕏
+- **HERMES (HERMES)** (39h پیش)
   - https://defillama.com/protocol/hermes
-  - 💰 $403,173 | 𝕏
-- **Allez Labs (-)** (4d پیش)
+  - 💰 $278,472 | 𝕏
+- **Allez Labs (-)** (5d پیش)
   - https://defillama.com/protocol/allez-labs
-  - 🔒 $12,393,440 TVL | 🔗 Solana | 𝕏
-- **FOBO (FOBO)** (5d پیش)
+  - 🔒 $12,667,610 TVL | 🔗 Solana | 𝕏
+- **FOBO (FOBO)** (6d پیش)
   - https://defillama.com/protocol/fobo
-  - 💰 $1,141,122 | 🔗 Robinhood Chain | 𝕏
+  - 💰 $1,031,622 | 🔗 Robinhood Chain | 𝕏
 
 ---
 
-**چشم‌انداز:** 🟡 تسک/کمپین: 1 | 🟢 مین‌نت: 5
+**چشم‌انداز:** 🟡 تسک/کمپین: 2 | 🟢 مین‌نت: 6
