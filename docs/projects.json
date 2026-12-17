@@ -1,10 +1,10 @@
 {
   "summary": {
     "testnet": 3,
-    "task_farmer": 598,
-    "mainnet": 835
+    "task_farmer": 600,
+    "mainnet": 837
   },
-  "timestamp": "2026-12-17 17:26 UTC",
+  "timestamp": "2026-12-17 23:16 UTC",
   "sources_failed": [
     "dropjet"
   ]
