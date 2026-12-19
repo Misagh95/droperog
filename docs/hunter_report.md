@@ -1,34 +1,34 @@
-# 🎯 DroperOG Hunter — 2026-12-19 16:12 (تهران)
+# 🎯 DroperOG Hunter — 2026-12-20 01:07 (تهران)
 
 🆕 **8 مورد تازه:**
 
 ## 🟡 تسک/کمپین (2)
 
-- **SEC DeFi Lending Statement, Two Airdrop Deadlines and Ethereum Back at No. 2** (31h پیش)
+- **SEC DeFi Lending Statement, Two Airdrop Deadlines and Ethereum Back at No. 2** (40h پیش)
   - https://airdropalert.com/blogs/sec-defi-lending-airdrop-updates/
 - **KYC for Airdrops: Should You Verify or Walk Away?** (2d پیش)
   - https://airdropalert.com/blogs/kyc-for-airdrops/
 
 ## 🟢 مین‌نت (6)
 
-- **Vanta Network (VANTA)** (39h پیش)
+- **Vanta Network (VANTA)** (2d پیش)
   - https://defillama.com/protocol/vanta-network
-  - 💰 $38,795,648 | 𝕏
+  - 💰 $38,138,739 | 𝕏
 - **Obex (-)** (2d پیش)
   - https://defillama.com/protocol/obex
-  - 🔒 $229,191,992 TVL | 🔗 Ethereum
-- **HyperLink hlHYPE (-)** (3d پیش)
+  - 🔒 $229,205,490 TVL | 🔗 Ethereum
+- **HyperLink hlHYPE (-)** (4d پیش)
   - https://www.hyperlink.xyz
-  - 🔒 $8,582,483 TVL | 🔗 Hyperliquid L1 | 𝕏
+  - 🔒 $8,602,102 TVL | 🔗 Hyperliquid L1 | 𝕏
 - **Spin Trading (SPIN)** (4d پیش)
   - https://defillama.com/protocol/spin-trading
-  - 💰 $83,293 | 🔗 Robinhood Chain | 𝕏
+  - 💰 $77,871 | 🔗 Robinhood Chain | 𝕏
 - **SUBFROSTAMM (-)** (4d پیش)
   - https://defillama.com/protocol/subfrostamm
-  - 🔒 $9,237,654 TVL | 🔗 Bitcoin | 𝕏
-- **HERMES (HERMES)** (4d پیش)
+  - 🔒 $9,205,775 TVL | 🔗 Bitcoin | 𝕏
+- **HERMES (HERMES)** (5d پیش)
   - https://defillama.com/protocol/hermes
-  - 💰 $521,630 | 𝕏
+  - 💰 $455,695 | 𝕏
 
 ---
 
