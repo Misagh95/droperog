@@ -1,14 +1,10 @@
 ==========================================================
-  DroperOG v2 — 2026-12-24 03:55:00
+  DroperOG v2 — 2026-12-24 11:03:58
 ==========================================================
 
   ⚠ منبع خراب: dropjet — این اسکن ناقص است (نتایج ممکن است کم باشند)
 
-  NEW (1):
-  🟢 yutori [Mainnet]  Trust: 61%
-     Chains: hyperliquidl1, elysiumkinetiq
-     Funding: $185,236
-     https://defillama.com/protocol/yutori
+  No new projects
 
   REMOVED (1): Blockscout
 
@@ -17,53 +13,53 @@
 --------------------------------------------------
 
 🟣 Testnet (2 — 1 with trust >= 65):
-  Rubic — 66% | binance, kava | $201,414 | DEX Aggregator
+  Rubic — 66% | binance, kava | $203,187 | DEX Aggregator
 
-🟢 Mainnet (834 — 498 with trust >= 65):
-  Falcon Finance — 84% | ethereum | $159,560,340 | Basis Trading
+🟢 Mainnet (834 — 499 with trust >= 65):
+  Falcon Finance — 84% | ethereum | $159,178,464 | Basis Trading
   PopDEX — 82% | morphtachyon | $30.00M | Join Private Beta, Trade
-  SSV Network — 81% | ethereum | $25,963,851 | Staking Pool
-  Aave V2 — 81% | ethereum, polygon, avalanche | $1,419,956,547 | Lending
+  SSV Network — 81% | ethereum | $26,339,597 | Staking Pool
+  cap — 81% | ethereum | $114,081,001 | Lending
+  Aave V2 — 81% | ethereum, polygon, avalanche | $1,455,948,785 | Lending
   Bulk — 80% | solana | $8M | Stake SOL, Trade Perps 
   N1 — 80% | n1 | $7M | Join Private Beta, Trade Perps
-  Rocket Pool — 78% | ethereum | $23,332,951 | Liquid Staking
-  Re — 78% | ethereum, base, arbitrum, avalanche | $22,919,378 | RWA
-  Solstice — 78% | solana | $11,659,658 | Basis Trading
-  cap — 78% | ethereum | $143,207,069 | Lending
-  THORChain DEX — 78% | thorchain, bitcoin, ethereum, binance, tron, bitcoincash, ripple, avalanche, doge, litecoin, solana, base, cosmos | $150,528,374 | Dexs
-  Bitway Earn — 78% | binance | $809,809,832 | Basis Trading
+  Rocket Pool — 78% | ethereum | $24,039,004 | Liquid Staking
+  Re — 78% | ethereum, base, arbitrum, avalanche | $23,097,317 | RWA
+  Solstice — 78% | solana | $11,831,386 | Basis Trading
+  THORChain DEX — 78% | thorchain, bitcoin, ethereum, binance, tron, bitcoincash, ripple, avalanche, doge, litecoin, solana, base, cosmos | $153,659,660 | Dexs
+  Bitway Earn — 78% | binance | $726,015,308 | Basis Trading
   Metric — 75% | ethereum, bnbchain, robinhood | NA | Trade on Metric, Provide Liquidity
-  Lido Liquid Staking — 75% | ethereum, solana, terra, moonriver, moonbeam | $14,724,215,859 TVL | Liquid Staking
-  Aave V3 — 75% | ethereum, base, arbitrum, plasma, monad, avalanche, binance, xlayer, polygon, xdai, optimism, mantle, megaeth, linea, celo, sonic, scroll, zksyncera, metis, soneium, fantom | $12,583,098,329 TVL | Lending
-  Morpho Blue — 75% | ethereum, base, robinhoodchain, stable, arc, arbitrum, hyperliquidl1, monad, pharos, xlayer, tempo, flare, worldchain, katana, citrea, etherlink, polygon, optimism, morph, unichain, megaeth, xdc, celo, plumemainnet, tac, klaytn, sei, soneium, avalanche, sonic, binance, rise, 0g, ink, lisk, abstract, xdai, linea, fraxtal, scroll, mode, corn, hemi, zircuit, bitlayer, botanix | $8,598,322,108 TVL | Lending
-  Binance staked ETH — 75% | ethereum, binance | $5,965,285,234 TVL | Liquid Staking
-  Ethena USDe — 75% | ethereum | $5,015,104,050 TVL | Basis Trading
-  Sky Lending — 75% | ethereum | $4,333,069,961 TVL | CDP
-  ether.fi Stake — 75% | ethereum, base, arbitrum, berachain, optimism, scroll | $3,026,736,687 TVL | Liquid Staking
+  Lido Liquid Staking — 75% | ethereum, solana, terra, moonriver, moonbeam | $15,095,479,912 TVL | Liquid Staking
+  Aave V3 — 75% | ethereum, base, arbitrum, plasma, monad, avalanche, binance, xlayer, polygon, xdai, optimism, mantle, megaeth, linea, celo, sonic, scroll, zksyncera, metis, soneium, fantom | $12,788,203,105 TVL | Lending
+  Morpho Blue — 75% | ethereum, base, robinhoodchain, stable, arc, arbitrum, hyperliquidl1, monad, pharos, xlayer, tempo, flare, worldchain, katana, citrea, etherlink, polygon, optimism, morph, unichain, megaeth, celo, xdc, plumemainnet, tac, klaytn, sei, soneium, avalanche, sonic, binance, rise, 0g, ink, lisk, abstract, xdai, linea, fraxtal, scroll, mode, corn, hemi, zircuit, bitlayer, botanix | $8,701,486,078 TVL | Lending
+  Binance staked ETH — 75% | ethereum, binance | $6,102,019,214 TVL | Liquid Staking
+  Ethena USDe — 75% | ethereum | $5,052,317,670 TVL | Basis Trading
+  Sky Lending — 75% | ethereum | $4,356,938,950 TVL | CDP
+  ether.fi Stake — 75% | ethereum, base, arbitrum, optimism, berachain, scroll | $3,098,535,652 TVL | Liquid Staking
 
 🟡 Social Tasks (600 — 304 with trust >= 65):
   Axis Robotics — 82% | ethereum | $12M | Sign up on Axis Hub, Complete simulation tasks
-  EigenCloud — 81% | ethereum | $79,176,405 | Restaking
-  Concrete — 78% | ethereum, stable, arbitrum, berachain, katana | $28,918,994 | Onchain Capital Allocator
-  Tornado Cash — 78% | ethereum, binance, arbitrum, xdai, avalanche, polygon, optimism, ethereumclassic | $18,441,772 | Privacy
-  Convex Finance — 78% | ethereum, fraxtal, arbitrum, polygon | $81,813,409 | Yield
+  EigenCloud — 81% | ethereum | $79,202,055 | Restaking
+  Concrete — 78% | ethereum, stable, arbitrum, berachain, katana | $28,654,810 | Onchain Capital Allocator
+  Tornado Cash — 78% | ethereum, binance, arbitrum, xdai, avalanche, polygon, optimism, ethereumclassic | $19,740,043 | Privacy
+  Convex Finance — 78% | ethereum, fraxtal, arbitrum, polygon | $83,555,364 | Yield
   PinkSale — 78% | binance, ethereum, polygon, cronos, avalanche, fantom | $11,692,807 | Launchpad
-  Veda — 75% | ink, ethereum, optimism, monad, plasma, hyperliquidl1, base, arbitrum, berachain, sonic, binance, bob, scroll | $1,311,516,316 TVL | Onchain Capital Allocator
-  PancakeSwap AMM — 75% | binance, arbitrum, ethereum, aptos, base, op_bnb, robinhoodchain, zksyncera, linea, monad, polygonzkevm | $1,025,450,224 TVL | Dexs
-  Huma — 75% | solana, ethereum, stellar, monad | $9,324,567 | RWA
-  Saturn — 75% | ethereum, xlayer, binance, monad | $7,378,654 | Stablecoin Wrapper
-  USD AI — 75% | arbitrum | $34,769,221 | RWA
-  Venice — 75% | base | $1,614,450,999 | Farm
+  Veda — 75% | ink, ethereum, optimism, monad, plasma, hyperliquidl1, base, arbitrum, berachain, sonic, binance, bob, scroll | $1,328,771,017 TVL | Onchain Capital Allocator
+  PancakeSwap AMM — 75% | binance, arbitrum, ethereum, aptos, base, op_bnb, robinhoodchain, zksyncera, linea, monad, polygonzkevm | $1,036,496,407 TVL | Dexs
+  Huma — 75% | solana, ethereum, stellar, monad | $9,273,587 | RWA
+  Saturn — 75% | ethereum, xlayer, binance, monad | $7,195,889 | Stablecoin Wrapper
+  USD AI — 75% | arbitrum | $35,642,014 | RWA
+  Anvil — 75% | ethereum | $63,353,573 | Collateral Management
+  Venice — 75% | base | $1,682,655,941 | Farm
   Upshift — 72% | ethereum, base, arbitrum, sui, solana, stellar, avalanche, flare, monad, hyperliquidl1, fluent, plasma, citrea, binance, mezo, ink | $10M | Onchain Capital Allocator
-  USDD — 72% | tron, ethereum, binance | $925,923,241 TVL | CDP
-  Uniswap V4 — 72% | ethereum, robinhoodchain, base, binance, monad, arbitrum, polygon, elysiumkinetiq, avalanche, ink, unichain, xlayer, arc, soneium, tempo, optimism, linea, celo, worldchain, megaeth, hyperliquidl1, zora, blast | $897,108,831 TVL | Dexs
-  Raydium AMM — 72% | solana | $665,291,477 TVL | Dexs
-  Defi Saver Asset Management — 72% | ethereum, arbitrum, optimism, base | $429,826,787 TVL | CDP Manager
-  M0 — 72% | ethereum | $294,326,205 TVL | Stablecoin Issuer
-  Lombard LBTC — 72% | bitcoin, ethereum | $211,319,278 TVL | Restaked BTC
-  KPK — 72% | ethereum, xdai, base, dydx, arbitrum, robinhoodchain, binance, arc, optimism, polygon, avalanche | $201,809,527 TVL | Risk Curators
+  USDD — 72% | tron, ethereum, binance | $926,790,006 TVL | CDP
+  Uniswap V4 — 72% | ethereum, robinhoodchain, base, binance, monad, arbitrum, polygon, elysiumkinetiq, avalanche, unichain, ink, xlayer, arc, soneium, tempo, optimism, linea, celo, worldchain, megaeth, hyperliquidl1, zora, blast | $899,331,491 TVL | Dexs
+  Raydium AMM — 72% | solana | $668,661,490 TVL | Dexs
+  Defi Saver Asset Management — 72% | ethereum, arbitrum, optimism, base | $439,172,931 TVL | CDP Manager
+  M0 — 72% | ethereum | $294,320,639 TVL | Stablecoin Issuer
+  KPK — 72% | ethereum, xdai, dydx, base, arbitrum, robinhoodchain, binance, arc, optimism, polygon, avalanche | $203,725,273 TVL | Risk Curators
 
 --------------------------------------------------
   Total: 1436 | Testnet: 2 | Social Tasks: 600 | Mainnet: 834
-  Last run: 238 min ago
+  Last run: 429 min ago
 ==========================================================
