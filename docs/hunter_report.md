@@ -1,4 +1,4 @@
-# 🎯 DroperOG Hunter — 2026-12-27 01:48 (تهران)
+# 🎯 DroperOG Hunter — 2026-12-27 09:50 (تهران)
 
 🆕 **9 مورد تازه:**
 
@@ -13,24 +13,24 @@
 
 ## 🟢 مین‌نت (6)
 
-- **USDD Smart Allocator (-)** (1h پیش)
+- **USDD Smart Allocator (-)** (9h پیش)
   - https://defillama.com/protocol/usdd-smart-allocator
-  - 🔒 $986,281,710 TVL | 🔗 Ethereum, Plasma
-- **Stargate DAO (STG)** (6h پیش)
+  - 🔒 $986,305,375 TVL | 🔗 Ethereum, Plasma
+- **Stargate DAO (STG)** (14h پیش)
   - https://stargate.finance/
-  - 💰 $2,971,526 | 𝕏
+  - 💰 $3,192,383 | 𝕏
 - **Perpium (PERP)** (2d پیش)
   - https://defillama.com/protocol/perpium
-  - 💰 $43,287 | 🔗 Elysium Kinetiq | 𝕏
+  - 💰 $42,920 | 🔗 Elysium Kinetiq | 𝕏
 - **Avalon Sui Lending (-)** (2d پیش)
   - https://app-sui.avalonfinance.xyz
-  - 🔒 $37,143,289 TVL | 🔗 Sui | 𝕏
+  - 🔒 $37,085,414 TVL | 🔗 Sui | 𝕏
 - **SPDR (SPDR)** (4d پیش)
   - https://spdr.live
-  - 💰 $3,053,941 | 🔗 Solana | 𝕏
-- **Avant avkBTC (avkBTC)** (4d پیش)
+  - 💰 $3,516,207 | 🔗 Solana | 𝕏
+- **Avant avkBTC (avkBTC)** (5d پیش)
   - https://app.avantprotocol.com/?ref=defillama
-  - 🔒 $11,242,301 TVL | 🔗 Ink | 𝕏
+  - 🔒 $11,201,883 TVL | 🔗 Ink | 𝕏
 
 ---
 
