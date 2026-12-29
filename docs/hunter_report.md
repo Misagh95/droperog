@@ -1,42 +1,39 @@
-# 🎯 DroperOG Hunter — 2026-12-29 02:24 (تهران)
+# 🎯 DroperOG Hunter — 2026-12-29 11:05 (تهران)
 
-🆕 **10 مورد تازه:**
+🆕 **9 مورد تازه:**
 
 ## 🟡 تسک/کمپین (1)
 
 - **MEXC Airdrop+: $140,000 Across Saturn and Predict.fun** (7d پیش)
   - https://airdrops.io/blog/mexc-airdrop-saturn-predict-fun/
 
-## 🟢 مین‌نت (9)
+## 🟢 مین‌نت (8)
 
-- **Hookit (HKT)** (12h پیش)
+- **Hookit (HKT)** (21h پیش)
   - https://defillama.com/protocol/hookit
-  - 💰 $8,729,648 | 𝕏
-- **Deflationary USD (DUSD)** (32h پیش)
+  - 💰 $7,486,285 | 𝕏
+- **Deflationary USD (DUSD)** (41h پیش)
   - https://defillama.com/protocol/deflationary-usd
-  - 💰 $123,347 | 𝕏
+  - 💰 $127,748 | 𝕏
 - **USDD Smart Allocator (-)** (2d پیش)
   - https://defillama.com/protocol/usdd-smart-allocator
-  - 🔒 $986,484,226 TVL | 🔗 Ethereum, Plasma
+  - 🔒 $986,486,626 TVL | 🔗 Ethereum, Plasma
 - **Stargate DAO (STG)** (2d پیش)
   - https://stargate.finance/
-  - 💰 $2,918,339 | 𝕏
+  - 💰 $2,925,333 | 𝕏
 - **Current Vaults (-)** (4d پیش)
   - https://www.current.finance/
-  - 🔒 $5,999,655 TVL | 🔗 Sui | 𝕏
+  - 🔒 $5,999,045 TVL | 🔗 Sui | 𝕏
 - **Perpium (PERP)** (4d پیش)
   - https://defillama.com/protocol/perpium
-  - 💰 $42,883 | 🔗 Elysium Kinetiq | 𝕏
+  - 💰 $43,548 | 🔗 Elysium Kinetiq | 𝕏
 - **Avalon Sui Lending (-)** (4d پیش)
   - https://app-sui.avalonfinance.xyz
-  - 🔒 $36,714,017 TVL | 🔗 Sui | 𝕏
+  - 🔒 $36,925,406 TVL | 🔗 Sui | 𝕏
 - **SPDR (SPDR)** (6d پیش)
   - https://spdr.live
-  - 💰 $3,214,226 | 🔗 Solana | 𝕏
-- **Avant avkBTC (avkBTC)** (6d پیش)
-  - https://app.avantprotocol.com/?ref=defillama
-  - 🔒 $11,123,447 TVL | 🔗 Ink | 𝕏
+  - 💰 $3,338,861 | 🔗 Solana | 𝕏
 
 ---
 
-**چشم‌انداز:** 🟡 تسک/کمپین: 1 | 🟢 مین‌نت: 9
+**چشم‌انداز:** 🟡 تسک/کمپین: 1 | 🟢 مین‌نت: 8
