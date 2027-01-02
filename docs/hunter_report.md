@@ -1,11 +1,6 @@
-# 🎯 DroperOG Hunter — 2027-01-01 23:48 (تهران)
+# 🎯 DroperOG Hunter — 2027-01-02 10:29 (تهران)
 
-🆕 **7 مورد تازه:**
-
-## 🔵 پوینت (1)
-
-- **QFEX Airdrop: Is a Points Program Coming? What Traders Know** (32h پیش)
-  - https://news.google.com/rss/articles/CBMiigFBVV95cUxNMmhvSkVXZGRFYmNTTXJLT1lQWklMMlZSa1dtcHJfR2preDllcFhwY3MzM1ZscE80TV83ZmFaUFdiUHVpZmk4dWNLOUZ3NWctZV91c1BmQ25QZ01QeE9kaWtEYkE2clVCVTJUU2RvZVJJQ2o2ZjcwbEdfaC1seVAwQy1helF2cWFhYkE?oc=5
+🆕 **6 مورد تازه:**
 
 ## 🟡 تسک/کمپین (1)
 
@@ -14,22 +9,22 @@
 
 ## 🟢 مین‌نت (5)
 
-- **HELLO DEX (HELLO)** (45h پیش)
+- **HELLO DEX (HELLO)** (2d پیش)
   - https://defillama.com/protocol/hello-dex
-  - 💰 $615,693 | 🔗 Binance, Ethereum, Supra, Base | 𝕏
+  - 💰 $588,224 | 🔗 Binance, Ethereum, Supra, Base | 𝕏
 - **Hookit (HKT)** (4d پیش)
   - https://defillama.com/protocol/hookit
-  - 💰 $6,079,481 | 𝕏
+  - 💰 $5,562,915 | 𝕏
 - **Deflationary USD (DUSD)** (5d پیش)
   - https://defillama.com/protocol/deflationary-usd
-  - 💰 $136,206 | 𝕏
-- **USDD Smart Allocator (-)** (5d پیش)
+  - 💰 $125,031 | 𝕏
+- **USDD Smart Allocator (-)** (6d پیش)
   - https://defillama.com/protocol/usdd-smart-allocator
-  - 🔒 $1,027,096,342 TVL | 🔗 Ethereum, Plasma
+  - 🔒 $1,027,111,012 TVL | 🔗 Ethereum, Plasma
 - **Stargate DAO (STG)** (6d پیش)
   - https://stargate.finance/
-  - 💰 $2,296,420 | 𝕏
+  - 💰 $2,223,529 | 𝕏
 
 ---
 
-**چشم‌انداز:** 🔵 پوینت: 1 | 🟡 تسک/کمپین: 1 | 🟢 مین‌نت: 5
+**چشم‌انداز:** 🟡 تسک/کمپین: 1 | 🟢 مین‌نت: 5
